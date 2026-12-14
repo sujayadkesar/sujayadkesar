@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-13",
+ "as_of": "2026-12-14",
  "contributions": {
   "total": 315,
   "weeks": [
@@ -54,12 +54,12 @@
    5,
    0,
    0,
-   3
+   8
   ]
  },
  "latest_push": {
-  "date": "2026-11-12",
-  "name": "vscexplorer"
+  "date": "2026-12-14",
+  "name": "LateralTrace"
  },
  "posts": [
   {
@@ -138,6 +138,13 @@
    "pushed": "2026-06-21",
    "stars": 3
   },
+  "LateralTrace": {
+   "archived": false,
+   "fork": false,
+   "language": "Rust",
+   "pushed": "2026-12-14",
+   "stars": 1
+  },
   "Let-s-Exploit": {
    "archived": false,
    "fork": false,
@@ -179,6 +186,13 @@
    "language": "Python",
    "pushed": "2026-08-10",
    "stars": 11
+  },
+  "PlasoStudio": {
+   "archived": false,
+   "fork": false,
+   "language": "Python",
+   "pushed": "2026-12-14",
+   "stars": 0
   },
   "RDP-BitmapCache_Parser": {
    "archived": false,
@@ -422,7 +436,7 @@
    "archived": false,
    "fork": false,
    "language": "Python",
-   "pushed": "2026-12-12",
+   "pushed": "2026-12-13",
    "stars": 4
   },
   "terminal_portfolio": {
@@ -487,11 +501,11 @@
   "stars": 329
  },
  "totals": {
-  "original_repos": 32,
-  "stars_original": 490
+  "original_repos": 34,
+  "stars_original": 491
  },
  "user": {
   "followers": 104,
-  "public_repos": 56
+  "public_repos": 58
  }
 }
